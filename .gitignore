@@ -1,0 +1,25 @@
+# Build / install
+primer_cli.egg-info/
+dist/
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+
+# Dev tools
+.pytest_cache/
+.DS_Store
+
+# Tests
+tests/
+
+# Internal docs (specs, plans)
+docs/specs/
+docs/plans/
+
+# Claude
+.claude/
